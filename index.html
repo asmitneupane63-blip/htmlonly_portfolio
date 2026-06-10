@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       index.html - Home Page
+       Portfolio for Asmit Neupane
+       Uses: HTML5, CSS3 (style.css), JavaScript (script.js)
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asmit Neupane | Portfolio</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION BAR
+       Fixed at top, contains links and dark mode toggle.
+       ============================================================ -->
+  <nav class="navbar">
+    <div class="container">
+      <!-- Brand / Logo -->
+      <a href="index.html" class="navbar-brand">Asmit<span>.</span></a>
+
+      <!-- Right side: nav links + hamburger + dark mode -->
+      <div class="nav-right">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Dark mode toggle button -->
+        <button id="darkModeBtn" title="Toggle dark mode">🌙</button>
+
+        <!-- Mobile hamburger menu button -->
+        <button class="hamburger" id="hamburger" aria-label="Open navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+       Full-height introduction section.
+       ============================================================ -->
+  <section class="hero">
+    <div class="container">
+
+      <!-- Left: Text content -->
+      <div class="hero-text">
+        <p class="hero-greeting fade-in-up">👋 Hello, I'm</p>
+        <h1 class="hero-name fade-in-up">Asmit Neupane</h1>
+        <p class="hero-title fade-in-up">BCS (Hons) Information Technology Student</p>
+        <p class="hero-intro fade-in-up">
+          I'm a passionate IT student at the University of Sunderland with a strong
+          interest in Full-Stack Web Development and Cybersecurity. I love building
+          responsive websites and solving real-world problems through code.
+        </p>
+        <div class="hero-buttons fade-in-up">
+          <a href="projects.html" class="btn btn-primary">View Projects</a>
+          <a href="assets/resume.pdf" class="btn btn-outline" download>Download CV</a>
+        </div>
+      </div>
+
+      <!-- Right: Profile image -->
+      <div class="hero-image-wrap">
+        <div class="profile-img-container">
+          <!-- Replace profile.jpg with your actual photo -->
+          <img src="images/profile.jpg" alt="Asmit Neupane"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span class="profile-placeholder" style="display:none;">👨‍💻</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATS / COUNTERS SECTION
+       Animated numbers that count up when scrolled into view.
+       ============================================================ -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="stats-grid">
+
+        <!-- Each .counter element uses data-target for the final number -->
+        <div class="stat-item">
+          <h3><span class="counter" data-target="4" data-suffix="+">0</span></h3>
+          <p>Projects Completed</p>
+        </div>
+
+        <div class="stat-item">
+          <h3><span class="counter" data-target="8" data-suffix="+">0</span></h3>
+          <p>Technologies Learned</p>
+        </div>
+
+        <div class="stat-item">
+          <h3><span class="counter" data-target="4">0</span></h3>
+          <p>Blog Posts Written</p>
+        </div>
+
+        <div class="stat-item">
+          <h3><span class="counter" data-target="2029">0</span></h3>
+          <p>Expected Graduation</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS PREVIEW SECTION
+       A quick overview of technologies I use.
+       ============================================================ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">My <span class="accent">Skills</span></h2>
+      <p class="section-subtitle">Technologies I work with</p>
+
+      <div class="skills-grid">
+        <div class="skill-pill">💻 HTML</div>
+        <div class="skill-pill">🎨 CSS</div>
+        <div class="skill-pill">⚡ JavaScript</div>
+        <div class="skill-pill">🅱️ Bootstrap</div>
+        <div class="skill-pill">🐘 PHP</div>
+        <div class="skill-pill">🗄️ MySQL</div>
+        <div class="skill-pill">🐍 Python</div>
+        <div class="skill-pill">🔧 Git/GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FEATURED PROJECTS SECTION
+       Showcases top 3 projects. See projects.html for all 4.
+       ============================================================ -->
+  <section class="section" style="background-color: var(--white); border-top: 1px solid var(--border);">
+    <div class="container">
+      <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+      <p class="section-subtitle">Some of my recent work</p>
+
+      <div class="featured-grid">
+
+        <!-- Project Card 1 -->
+        <div class="card">
+          <h3>Calculator Application</h3>
+          <p>A responsive calculator built with HTML, CSS, and JavaScript featuring DOM manipulation and event handling.</p>
+          <div class="tags">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="card">
+          <h3>Login Form System</h3>
+          <p>A responsive login form with complete JavaScript validation covering email format, password strength, and UX.</p>
+          <div class="tags">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="card">
+          <h3>Personal Portfolio Website</h3>
+          <p>This multi-page portfolio website demonstrating responsive design, navigation systems, and Bootstrap components.</p>
+          <div class="tags">
+            <span class="badge">HTML</span>
+            <span class="badge">CSS</span>
+            <span class="badge">Bootstrap</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Link to full projects page -->
+      <div style="text-align: center; margin-top: 2.5rem;">
+        <a href="projects.html" class="btn btn-primary">View All Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="name">Asmit Neupane</p>
+      <p class="role">BCS (Hons) Information Technology Student</p>
+
+      <ul class="footer-links">
+        <li><a href="mailto:asmitneupane63@gmail.com">📧 Email</a></li>
+        <li><a href="https://github.com/asmitneupane63-blip" target="_blank">🐙 GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/asmit-neupane-90b3a0193/" target="_blank">💼 LinkedIn</a></li>
+      </ul>
+
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Asmit Neupane. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top Button -->
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>

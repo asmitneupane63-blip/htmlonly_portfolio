@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       contact.html - Contact Page
+       Portfolio for Asmit Neupane
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Asmit Neupane</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">Asmit<span>.</span></a>
+
+      <div class="nav-right">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="darkModeBtn" title="Toggle dark mode">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       PAGE HEADER
+       ============================================================ -->
+  <div class="page-header page-top">
+    <div class="container">
+      <h1>Get In <span style="color: #60a5fa;">Touch</span></h1>
+      <p>Have a question or want to connect? I'd love to hear from you.</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       CONTACT SECTION
+       Left: Personal info | Right: Contact form
+       ============================================================ -->
+  <section class="section">
+    <div class="container">
+
+      <div class="contact-grid">
+
+        <!-- ===== Left column: Contact Info ===== -->
+        <div>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 0.5rem;">
+            Contact <span class="accent">Info</span>
+          </h2>
+          <p style="margin-bottom: 2rem; color: #64748b; font-size: 0.95rem;">
+            Feel free to reach out for collaboration, questions, or just to say hi!
+          </p>
+
+          <!-- Name -->
+          <div class="contact-info-item">
+            <div class="contact-icon">👤</div>
+            <div>
+              <h4>Name</h4>
+              <p>Asmit Neupane</p>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="contact-info-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:asmitneupane63@gmail.com">asmitneupane63@gmail.com</a>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="contact-info-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p>+977-9820295105</p>
+            </div>
+          </div>
+
+          <!-- Location -->
+          <div class="contact-info-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <h4>Location</h4>
+              <p>Bharatpur-25, Chitwan, Nepal</p>
+            </div>
+          </div>
+
+          <!-- Social links -->
+          <div style="margin-top: 2rem;">
+            <h4 style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b; margin-bottom: 1rem;">
+              Connect Online
+            </h4>
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <a href="https://github.com/asmitneupane63-blip"
+                 target="_blank" class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 1rem;">
+                🐙 GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/asmit-neupane-90b3a0193/"
+                 target="_blank" class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 1rem;">
+                💼 LinkedIn
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===== Right column: Contact Form ===== -->
+        <div class="contact-form">
+          <h3 style="margin-bottom: 1.5rem; font-size: 1.2rem;">Send Me a Message</h3>
+
+          <!-- Contact form - validated by JavaScript in script.js -->
+          <form id="contactForm" novalidate>
+
+            <!-- Full Name -->
+            <div class="form-group">
+              <label for="contactName">Full Name *</label>
+              <input
+                type="text"
+                id="contactName"
+                name="name"
+                placeholder="Your full name"
+                autocomplete="name"
+              />
+              <!-- Error message shown by JS if field is empty -->
+              <span class="error-msg" id="nameError"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group">
+              <label for="contactEmail">Email Address *</label>
+              <input
+                type="email"
+                id="contactEmail"
+                name="email"
+                placeholder="your@email.com"
+                autocomplete="email"
+              />
+              <span class="error-msg" id="emailError"></span>
+            </div>
+
+            <!-- Subject -->
+            <div class="form-group">
+              <label for="contactSubject">Subject *</label>
+              <input
+                type="text"
+                id="contactSubject"
+                name="subject"
+                placeholder="What is this about?"
+              />
+              <span class="error-msg" id="subjectError"></span>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group">
+              <label for="contactMessage">Message *</label>
+              <textarea
+                id="contactMessage"
+                name="message"
+                placeholder="Write your message here..."
+                rows="5"
+              ></textarea>
+              <span class="error-msg" id="messageError"></span>
+            </div>
+
+            <!-- Submit button -->
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Send Message
+            </button>
+
+            <!-- Success message displayed after valid submission -->
+            <div id="formSuccess">
+              ✅ Thank you! Your message has been received. I'll get back to you soon.
+            </div>
+
+          </form>
+        </div><!-- /contact-form -->
+
+      </div><!-- /contact-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="name">Asmit Neupane</p>
+      <p class="role">BCS (Hons) Information Technology Student</p>
+      <ul class="footer-links">
+        <li><a href="mailto:asmitneupane63@gmail.com">📧 Email</a></li>
+        <li><a href="https://github.com/asmitneupane63-blip" target="_blank">🐙 GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/asmit-neupane-90b3a0193/" target="_blank">💼 LinkedIn</a></li>
+      </ul>
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Asmit Neupane. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

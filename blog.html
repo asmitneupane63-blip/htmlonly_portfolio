@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       blog.html - Blog Page
+       Portfolio for Asmit Neupane
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog | Asmit Neupane</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+       ============================================================ -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">Asmit<span>.</span></a>
+
+      <div class="nav-right">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="darkModeBtn" title="Toggle dark mode">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       PAGE HEADER
+       ============================================================ -->
+  <div class="page-header page-top">
+    <div class="container">
+      <h1>My <span style="color: #60a5fa;">Blog</span></h1>
+      <p>Thoughts, reflections, and things I've learned along the way</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       BLOG POSTS SECTION
+       ============================================================ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Latest <span class="accent">Posts</span></h2>
+      <p class="section-subtitle">4 posts written so far</p>
+
+      <div class="blog-grid">
+
+        <!-- ====== Blog Post 1 ====== -->
+        <article class="blog-card">
+          <!-- Placeholder image area with icon -->
+          <div class="blog-img">🚀</div>
+
+          <div class="blog-body">
+            <p class="blog-date">📅 January 15, 2025</p>
+            <h3>My Journey into Web Development</h3>
+            <p>
+              When I first started learning web development, I didn't know where to
+              begin. In this post, I share how I discovered my passion for coding
+              and the first steps I took to become a developer.
+            </p>
+            <!-- Read More button (href would link to a full post page) -->
+            <a href="#" class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 1.1rem;">Read More →</a>
+          </div>
+        </article>
+
+        <!-- ====== Blog Post 2 ====== -->
+        <article class="blog-card">
+          <div class="blog-img">📄</div>
+
+          <div class="blog-body">
+            <p class="blog-date">📅 February 20, 2025</p>
+            <h3>Understanding HTML Structure</h3>
+            <p>
+              HTML is the backbone of every web page. In this post, I break down
+              the key elements of HTML5, explain semantic tags, and show why
+              good document structure matters for accessibility and SEO.
+            </p>
+            <a href="#" class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 1.1rem;">Read More →</a>
+          </div>
+        </article>
+
+        <!-- ====== Blog Post 3 ====== -->
+        <article class="blog-card">
+          <div class="blog-img">🎨</div>
+
+          <div class="blog-body">
+            <p class="blog-date">📅 March 10, 2025</p>
+            <h3>Building Responsive Websites with CSS</h3>
+            <p>
+              CSS Flexbox and Grid have transformed the way we build layouts.
+              In this post, I explain how I learned to create responsive,
+              mobile-first designs and why it matters for modern web users.
+            </p>
+            <a href="#" class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 1.1rem;">Read More →</a>
+          </div>
+        </article>
+
+        <!-- ====== Blog Post 4 ====== -->
+        <article class="blog-card">
+          <div class="blog-img">🔐</div>
+
+          <div class="blog-body">
+            <p class="blog-date">📅 April 5, 2025</p>
+            <h3>Why I'm Interested in Cybersecurity</h3>
+            <p>
+              As I learned more about web development, I became fascinated with how
+              systems can be compromised. This post explains why cybersecurity is
+              a growing passion of mine and how I plan to pursue it alongside development.
+            </p>
+            <a href="#" class="btn btn-outline" style="font-size: 0.85rem; padding: 0.4rem 1.1rem;">Read More →</a>
+          </div>
+        </article>
+
+      </div><!-- /blog-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NEWSLETTER SECTION (simple, no backend)
+       ============================================================ -->
+  <section class="section" style="background-color: var(--white); border-top: 1px solid var(--border);">
+    <div class="container" style="text-align: center;">
+      <h2 class="section-title">Stay <span class="accent">Updated</span></h2>
+      <p class="section-subtitle">More posts on web development and cybersecurity coming soon</p>
+      <p style="max-width: 500px; margin: 0 auto 1.5rem; color: #64748b; font-size: 0.95rem;">
+        I write about my learning journey as a CS student — covering HTML, CSS, JavaScript,
+        Python, and security topics. Check back regularly for new posts!
+      </p>
+      <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="name">Asmit Neupane</p>
+      <p class="role">BCS (Hons) Information Technology Student</p>
+      <ul class="footer-links">
+        <li><a href="mailto:asmitneupane63@gmail.com">📧 Email</a></li>
+        <li><a href="https://github.com/asmitneupane63-blip" target="_blank">🐙 GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/asmit-neupane-90b3a0193/" target="_blank">💼 LinkedIn</a></li>
+      </ul>
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Asmit Neupane. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>

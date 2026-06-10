@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       about.html - About Page
+       Portfolio for Asmit Neupane
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Asmit Neupane</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION (same on every page)
+       ============================================================ -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-brand">Asmit<span>.</span></a>
+
+      <div class="nav-right">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <button id="darkModeBtn" title="Toggle dark mode">🌙</button>
+        <button class="hamburger" id="hamburger" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       PAGE HEADER
+       ============================================================ -->
+  <div class="page-header page-top">
+    <div class="container">
+      <h1>About <span style="color: #60a5fa;">Me</span></h1>
+      <p>Learn more about my background, education, and goals</p>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ABOUT ME SECTION
+       ============================================================ -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Left: Photo and quick info -->
+        <div class="about-photo-wrap">
+          <div class="profile-img-container">
+            <img src="images/profile.jpg" alt="Asmit Neupane"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+            <span class="profile-placeholder" style="display:none;">👨‍💻</span>
+          </div>
+
+          <!-- Quick info card -->
+          <div class="card" style="text-align: left;">
+            <p style="margin-bottom: 0.6rem;"><strong>📍 Location:</strong><br/>Bharatpur-25, Chitwan, Nepal</p>
+            <p style="margin-bottom: 0.6rem;"><strong>🎓 University:</strong><br/>University of Sunderland</p>
+            <p style="margin-bottom: 0.6rem;"><strong>📅 Graduation:</strong><br/>Expected 2029</p>
+            <p style="margin-bottom: 0;"><strong>💼 Focus:</strong><br/>Web Dev & Cybersecurity</p>
+          </div>
+        </div>
+
+        <!-- Right: About text and sections -->
+        <div>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 1rem;">
+            Hi, I'm <span class="accent">Asmit</span>
+          </h2>
+          <p>
+            I am a BCS (Hons) Information Technology student at the University of Sunderland
+            with a strong passion for Full-Stack Web Development and Cybersecurity.
+          </p>
+          <p>
+            I enjoy creating responsive websites, solving programming challenges, and continuously
+            learning modern technologies. My current focus is on improving my skills in HTML, CSS,
+            JavaScript, PHP, MySQL, Python, and Git/GitHub while building practical projects that
+            deepen my understanding of software development.
+          </p>
+          <p>
+            My long-term goal is to become a skilled software developer capable of building secure,
+            scalable applications that make a real difference.
+          </p>
+
+          <!-- Action buttons -->
+          <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem;">
+            <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+            <a href="assets/resume.pdf" class="btn btn-outline" download>Download CV</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EDUCATION SECTION
+       ============================================================ -->
+  <section class="section" style="background-color: var(--white); border-top: 1px solid var(--border);">
+    <div class="container">
+      <h2 class="section-title">My <span class="accent">Education</span></h2>
+      <p class="section-subtitle">Academic background and qualifications</p>
+
+      <!-- Education Card 1 -->
+      <div class="education-card">
+        <h4>BCS (Hons) Information Technology</h4>
+        <p class="school">University of Sunderland</p>
+        <p class="years">2024 – Expected 2029 &nbsp;|&nbsp; Studying</p>
+      </div>
+
+      <!-- Education Card 2 -->
+      <div class="education-card">
+        <h4>Secondary Education (SEE)</h4>
+        <p class="school">Nepal Government Secondary School</p>
+        <p class="years">Completed &nbsp;|&nbsp; Bharatpur, Chitwan</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS SECTION (with progress bars)
+       ============================================================ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Technical <span class="accent">Skills</span></h2>
+      <p class="section-subtitle">Progress in key technologies</p>
+
+      <!-- Two-column layout for skills -->
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0 3rem;">
+
+        <!-- Left column -->
+        <div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>HTML</span><span>90%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="90"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>CSS</span><span>85%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>JavaScript</span><span>80%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Bootstrap</span><span>85%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="85"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column -->
+        <div>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>PHP</span><span>70%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>MySQL</span><span>75%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="75"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Python</span><span>80%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="80"></div>
+            </div>
+          </div>
+
+          <div class="skill-bar-wrap">
+            <div class="skill-bar-label"><span>Git / GitHub</span><span>75%</span></div>
+            <div class="skill-bar-track">
+              <div class="skill-bar-fill" data-width="75"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       LEARNING JOURNEY / TIMELINE SECTION
+       ============================================================ -->
+  <section class="section" style="background-color: var(--white); border-top: 1px solid var(--border);">
+    <div class="container">
+      <h2 class="section-title">Learning <span class="accent">Journey</span></h2>
+      <p class="section-subtitle">My development milestones</p>
+
+      <div style="max-width: 600px; margin: 0 auto;">
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <p class="timeline-year">2024</p>
+            <h4>Started Web Development</h4>
+            <p>Began studying HTML, CSS, and JavaScript as part of my BCS IT degree at the University of Sunderland.</p>
+          </div>
+
+          <div class="timeline-item">
+            <p class="timeline-year">2025</p>
+            <h4>Built Personal Projects</h4>
+            <p>Completed a Calculator Application and Login Form System, applying DOM manipulation and form validation.</p>
+          </div>
+
+          <div class="timeline-item">
+            <p class="timeline-year">2026</p>
+            <h4>Learning Full-Stack Development</h4>
+            <p>Expanding into PHP, MySQL, Python, and Git/GitHub to build more complete, database-driven applications.</p>
+          </div>
+
+          <div class="timeline-item">
+            <p class="timeline-year">2029</p>
+            <h4>Expected Graduation</h4>
+            <p>Planning to graduate with a BCS (Hons) in Information Technology and enter the software industry.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       INTERESTS SECTION
+       ============================================================ -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">My <span class="accent">Interests</span></h2>
+      <p class="section-subtitle">What I enjoy beyond the classroom</p>
+
+      <div class="interests-wrap" style="justify-content: center;">
+        <span class="interest-chip">🌐 Full-Stack Web Development</span>
+        <span class="interest-chip">🔐 Cybersecurity</span>
+        <span class="interest-chip">💻 Coding</span>
+        <span class="interest-chip">📷 Photography</span>
+        <span class="interest-chip">🎬 Videography</span>
+        <span class="interest-chip">🎮 Gaming</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CAREER GOALS SECTION
+       ============================================================ -->
+  <section class="section" style="background-color: var(--white); border-top: 1px solid var(--border);">
+    <div class="container">
+      <h2 class="section-title">Career <span class="accent">Goals</span></h2>
+      <p class="section-subtitle">Where I'm headed</p>
+
+      <div class="featured-grid">
+        <div class="card">
+          <p style="font-size: 2rem; margin-bottom: 0.75rem;">🌐</p>
+          <h3 style="font-size: 1.05rem; margin-bottom: 0.5rem;">Full-Stack Developer</h3>
+          <p style="font-size: 0.875rem; margin: 0;">Build complete web applications from front-end interfaces to back-end APIs and databases.</p>
+        </div>
+        <div class="card">
+          <p style="font-size: 2rem; margin-bottom: 0.75rem;">🔐</p>
+          <h3 style="font-size: 1.05rem; margin-bottom: 0.5rem;">Security-Focused Engineer</h3>
+          <p style="font-size: 0.875rem; margin: 0;">Understand and apply cybersecurity principles to build applications that are secure by design.</p>
+        </div>
+        <div class="card">
+          <p style="font-size: 2rem; margin-bottom: 0.75rem;">🚀</p>
+          <h3 style="font-size: 1.05rem; margin-bottom: 0.5rem;">Continuous Learner</h3>
+          <p style="font-size: 0.875rem; margin: 0;">Stay current with evolving technologies and contribute to meaningful software projects.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="name">Asmit Neupane</p>
+      <p class="role">BCS (Hons) Information Technology Student</p>
+      <ul class="footer-links">
+        <li><a href="mailto:asmitneupane63@gmail.com">📧 Email</a></li>
+        <li><a href="https://github.com/asmitneupane63-blip" target="_blank">🐙 GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/asmit-neupane-90b3a0193/" target="_blank">💼 LinkedIn</a></li>
+      </ul>
+      <p class="footer-copy">&copy; <span id="currentYear"></span> Asmit Neupane. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll To Top -->
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
